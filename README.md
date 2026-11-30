@@ -4,7 +4,7 @@ A Java-based rehabilitation and community-contribution platform. Participants ex
 
 ## Run locally
 
-Requirements: Java 21+, PostgreSQL, Python 3 (model download only), curl and tar. Maven is bootstrapped with a checksum by `./mvnw`.
+Requirements: Java 21+, PostgreSQL, Python 3 (model downloads only), curl and tar. Maven is bootstrapped with a checksum by `./mvnw`.
 
 ```sh
 createdb -h localhost reconnect
